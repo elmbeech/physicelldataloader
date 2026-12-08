@@ -644,7 +644,6 @@ class TimeSeries:
         # output
         return dlr_variable_range
 
-    colorbar, tightlayout
 
     def plot_contour(
             self,
@@ -1174,8 +1173,6 @@ class TimeSeries:
         """
         return self.l_annmcds
 
-
-    dead, tightlayout
 
     def plot_scatter(
             self,

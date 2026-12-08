@@ -2861,7 +2861,7 @@ class TimeStep:
                 if False, a numpy array with shape czyx is the output.
 
         output:
-            a_tczyx_img: numpy array or ome tiff file.
+            a_czyx_img: numpy array or ome tiff file.
 
         description:
             function to transform chosen mcds output into an 1[um] spaced
@@ -3011,7 +3011,7 @@ class TimeStep:
                         df_yxchannel = df_yxchannel.pivot(columns=ls_coor[0], index=ls_coor[1], values=s_channel)
                     a_yx_img = df_yxchannel.values
 
-                    # grow
+                    # grow (imagine)
                     a_yx_img = imagine.grow_seed(a_yx_img, i_step=di_grow[s_channel], b_verbose=False)
 
                     # update output
